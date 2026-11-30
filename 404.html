@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사진 모으기</title>
+<script>
+  // ▼ 웹 앱 주소(/exec 로 끝나는 주소)를 아래 따옴표 안에 붙여넣으세요.
+  const APP_URL = '여기에_웹앱_exec_주소';
+
+  // litcol.github.io/fukuoka → 웹앱주소?e=fukuoka 로 이동
+  const key = decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0] || '');
+  if (key && /^https:\/\/script\.google\.com\//.test(APP_URL)) {
+    location.replace(APP_URL + '?e=' + encodeURIComponent(key.toLowerCase()));
+  }
+</script>
+<style>
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+         color:#1d1f23; background:#f6f7f9; text-align:center; padding:80px 20px; }
+  a { color:#1a73e8; }
+</style>
+</head>
+<body>
+  <p>업로드 페이지로 이동하는 중이에요…</p>
+  <p><a href="/">사진 모으기 홈</a></p>
+</body>
+</html>
